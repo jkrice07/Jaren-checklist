@@ -1,0 +1,7 @@
+echo "# Jaren-checklist" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/jkrice07/Jaren-checklist.git
+git push -u origin main
